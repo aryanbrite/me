@@ -480,8 +480,10 @@ nav {
 }
 
 .thing {
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
     padding-top: 7vh;
+
 }
 
 .imo {
