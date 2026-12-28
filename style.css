@@ -574,10 +574,6 @@ nav {
     transition: 0.3s;
 }
 
-.testimonial:hover {
-    box-shadow: 8px 8px 0 rgb(0, 0, 0, 0.06);
-}
-
 /* only the card under the pointer turns blue, not its neighbours */
 .testimonial:hover,
 .testimonial:focus-visible {
