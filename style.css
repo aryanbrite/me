@@ -575,12 +575,12 @@ nav {
 }
 
 .testimonial:hover {
-    transform: translateY(-4px);
     box-shadow: 8px 8px 0 rgb(0, 0, 0, 0.06);
 }
 
-.testimonials-row:hover .testimonial,
-.testimonials-row:focus-within .testimonial {
+/* only the card under the pointer turns blue, not its neighbours */
+.testimonial:hover,
+.testimonial:focus-visible {
     border-color: rgb(0, 0, 238);
 }
 
