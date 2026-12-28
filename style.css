@@ -585,7 +585,7 @@ nav {
     flex-wrap: wrap;
 }
 
-.testimonial-pic {
+.testimonials .testimonial-pic {
     width: 40px;
     height: 40px;
     border-radius: 50%;
@@ -594,12 +594,12 @@ nav {
     background-color: rgb(240, 240, 240);
 }
 
-.testimonial-name {
+.testimonials .testimonial-name {
     font-family: safiro, safiro Fallback;
     font-weight: 1;
 }
 
-.testimonial-id {
+.testimonials .testimonial-id {
     font-family: Arial, Helvetica, sans-serif;
     font-size: small;
     color: rgb(65, 65, 65);
@@ -609,7 +609,7 @@ nav {
     content: "@";
 }
 
-.testimonial-text p {
+.testimonials .testimonial-text p {
     font-family: Arial, Helvetica, sans-serif;
     font-size: 14px;
     line-height: 1.65;
