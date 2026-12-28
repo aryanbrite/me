@@ -503,6 +503,15 @@ nav {
 
 .testimonials {
     display: block;
+    /* the strip lives inside the timeline's list, so cancel the list padding
+       to line up with the section headings instead of the indented list text */
+    margin-left: -40px;
+}
+
+@media (max-width: 516px) {
+    .testimonials {
+        margin-left: 0;
+    }
 }
 
 .testimonials h2 {
@@ -523,8 +532,6 @@ nav {
     display: flex;
     flex-direction: column;
     gap: 16px;
-    margin-left: -15%;
-    margin-right: -15%;
 }
 
 .testimonials-row {
@@ -563,7 +570,7 @@ nav {
 .testimonial {
     width: 420px;
     flex: 0 0 420px;
-    border: 1px solid rgb(0, 0, 238);
+    border: 1px solid rgb(0, 0, 0);
     border-radius: 12px;
     padding: 18px 20px;
     display: flex;
@@ -575,7 +582,12 @@ nav {
 
 .testimonial:hover {
     transform: translateY(-4px);
-    box-shadow: 0 0 0 1px rgb(0, 0, 238), 8px 8px 0 rgb(0, 0, 238, 0.08);
+    box-shadow: 8px 8px 0 rgb(0, 0, 0, 0.06);
+}
+
+.testimonials-row:hover .testimonial,
+.testimonials-row:focus-within .testimonial {
+    border-color: rgb(0, 0, 238);
 }
 
 .testimonial-top {
@@ -622,10 +634,6 @@ nav {
 }
 
 @media (max-width: 900px) {
-    .testimonials-rows {
-        margin-left: -8%;
-        margin-right: -8%;
-    }
     .testimonial {
         width: 300px;
         flex: 0 0 300px;
