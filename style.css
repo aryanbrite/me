@@ -503,15 +503,9 @@ nav {
 
 .testimonials {
     display: block;
-    /* the strip lives inside the timeline's list, so cancel the list padding
-       to line up with the section headings instead of the indented list text */
-    margin-left: -40px;
-}
-
-@media (max-width: 516px) {
-    .testimonials {
-        margin-left: 0;
-    }
+    /* the strip lives inside the timeline's list, so it already picks up the
+       same left margin as that phase's text and photos */
+    margin-left: 0;
 }
 
 .testimonials h2 {
