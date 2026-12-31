@@ -3,7 +3,7 @@
 
 <h1 align="center">Aryan Brite</h1>
 
-<p align="center"> A digital journal and personal portfolio of my gap year after high school. I created it just to have a place to record my experiences, mistakes, experiments, projects, memories, and random thoughts while I figure out what to do next. 
+<p align="center"> A digital journal and personal portfolio of me. I created it just to have a place to record my experiences, mistakes, experiments, projects, memories, and random thoughts while I figure out what to do next. 
 </p>
 
 ---
@@ -19,12 +19,9 @@
 </p>
 
 > [!IMPORTANT]
-> **AI Usage:** ChatGPT was used only for occasional conceptual guidance and CSS references but not directly copy pasted. A bit of chatgpt I used to make the badges of this README. The content is my me. Git commits messages were autocommited by the buildin VS code feature.
->
+> For the new submission to Clanker, I think I have not used any AI.
+> **AI Usage:** ChatGPT was used only for occasional conceptual guidance and CSS references but not directly copy pasted. Git commits messages were auto-written by the buildin VS code feature.
 > I used chatgpt and copilot to make the image gallery wall but i fixed the ui by myself later.
-
-> [!NOTE]
-> Most of the website content was Copy-Pasted from my previous portfolio. Therefore, content-writing time recorded is least. The About section and the Daily message was written specifically for this version, so that time is recorded..
 
 ## Screenshot
 ![screenshot](assets/ss.png)
@@ -41,21 +38,17 @@ Projects and achievements
 
 ### Gallery
 
-A collection of photographs and memories.
+A collection of photographs and memories (WIP)
 
 ### Blog
 
 Long-form posts and stories about experiences, projects, and ideas. Only Template is made for now, I will write them later.
 
-### Daily
-
-A lightweight public diary where I daily leave short updates and thoughts.
-
 ## Tech Stack
 - HTML
 - CSS
 - Vanilla JavaScript
-- GitHub Pages
+- Vercel
 
 I made this using only custom css. No tailwind/frameworks and components
 
